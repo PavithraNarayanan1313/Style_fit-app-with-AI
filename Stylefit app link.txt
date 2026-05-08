@@ -1,0 +1,44 @@
+PROJECT TITLE
+Stitch Style Connect
+
+PROJECT DESCRIPTION
+Stitch Style Connect is a smart tailoring and fashion service platform developed using Lovable AI. 
+This application connects customers with tailors, designers, style consultants, and dry cleaning services in one platform.
+
+FEATURES
+- User authentication and login
+- Tailor booking system
+- Style consultation
+- Designer service integration
+- Dry cleaning support
+- Responsive UI design
+- Modern fashion-based interface
+- Customer-friendly navigation
+
+TECHNOLOGIES USED
+- Lovable AI
+- React
+- TypeScript
+- Supabase
+- HTML
+- CSS
+- JavaScript
+
+PROJECT LINK
+https://stitch-style-connect.lovable.app
+
+GITHUB PURPOSE
+This project is uploaded for learning, portfolio, and development purposes.
+
+FUTURE ENHANCEMENTS
+- AI-based dress recommendations
+- Online payment integration
+- Order tracking
+- Chat support
+- Mobile application support
+
+DEVELOPER
+Pavithra N
+
+NOTE
+This project is created as part of UI/UX and full stack learning.
